@@ -1,0 +1,34 @@
+FONT CJKFont1Sans-KXReviewedPart1-Regular.otf 65112 2fe3eb851d90ad568af11d99bf448458c384a497 8098db4935277bf10944b0e1aa493d6779dba23d3a0668d5c7cefec299f0a760 {'1': 'CJKFont1 Sans-KX Reviewed Part 1', '2': 'Regular', '4': 'CJKFont1 Sans-KX Reviewed Part 1 Regular', '6': 'CJKFont1Sans-KXReviewedPart1-Regular', '13': 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.', '14': 'http://scripts.sil.org/OFL', '16': 'CJKFont1 Sans-KX Reviewed Part 1', '17': 'Regular'} fsType 0
+FONT GenYoGothic2TC-R.otf 10759512 ebccda7978dba2cb49ddcf374af7930fd3ff70e6 8f49bf82d2f47148eb54696c5c91dbe9d98d7f97f25e5a591dafab5ef8243f80 {'1': 'GenYoGothic2 TC R', '2': 'Regular', '4': 'GenYoGothic2 TC R', '6': 'GenYoGothic2TC-R', '13': 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.', '14': 'http://scripts.sil.org/OFL', '16': 'GenYoGothic2 TC', '17': 'R'} fsType 0
+FONT GenYoGothic2TW-R.otf 10753852 f3a122cb41c220b7d09a3e9802d3d658a8e043e1 425f22fe1e7cf51d6afb5a6a0608f6c6e45b69a71ca3a1f73f13fedc5253f3c3 {'1': 'GenYoGothic2 TW R', '2': 'Regular', '4': 'GenYoGothic2 TW R', '6': 'GenYoGothic2TW-R', '13': 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.', '14': 'http://scripts.sil.org/OFL', '16': 'GenYoGothic2 TW', '17': 'R'} fsType 0
+CMP U+4E00 一 ['cid00249', 'cid09481', 'cid09481'] [5, 5, 5] [True, True, True]
+CMP U+4E8C 二 ['cid00250', 'cid09669', 'cid09669'] [10, 10, 10] [False, False, True]
+CMP U+5341 十 ['cid00251', 'cid11655', 'cid11655'] [10, 13, 13] [False, False, True]
+CMP U+571F 土 ['cid00252', 'cid13243', 'cid13243'] [15, 17, 17] [False, False, True]
+CMP U+58EB 士 ['cid00253', 'cid13974', 'cid13974'] [15, 17, 17] [False, False, True]
+CMP U+5927 大 ['cid00254', 'cid14075', 'cid14075'] [16, 16, 16] [False, False, True]
+CMP U+5C0F 小 ['cid00255', 'cid15736', 'cid15736'] [19, 19, 19] [False, False, True]
+CMP U+5DE5 工 ['cid00256', 'cid16644', 'cid16644'] [15, 13, 13] [False, False, True]
+CMP U+5E72 干 ['cid00257', 'cid16853', 'cid16853'] [15, 17, 17] [False, False, True]
+CMP U+65E5 日 ['cid00258', 'cid20220', 'cid20220'] [19, 19, 19] [False, False, True]
+CMP U+6708 月 ['cid00259', 'cid62384', 'cid20694'] [31, 22, 25] [False, False, False]
+CMP U+6728 木 ['cid00260', 'cid20754', 'cid20754'] [21, 19, 19] [False, False, True]
+CMP U+7530 田 ['cid00261', 'cid27065', 'cid27065'] [24, 29, 29] [False, False, True]
+CMP U+76EE 目 ['cid00262', 'cid27864', 'cid27864'] [24, 24, 24] [False, False, True]
+CMP U+79BE 禾 ['cid00263', 'cid29072', 'cid29072'] [26, 23, 23] [False, False, True]
+CMP U+9751 靑 ['cid00264', 'cid43649', 'cid43649'] [46, 48, 48] [False, False, True]
+CMP U+9752 青 ['cid00264', 'cid43649', 'cid43650'] [46, 48, 48] [False, False, False]
+CMP U+9755 靕 ['cid00385', 'cid43654', 'cid43655'] [71, 69, 69] [False, False, False]
+CMP U+9756 靖 ['cid00272', 'cid58888', 'cid43656'] [72, 71, 71] [False, False, False]
+CMP U+9757 靗 ['cid00265', 'cid43659', 'cid43660'] [82, 81, 87] [False, False, False]
+CMP U+9758 靘 ['cid00266', 'cid43661', 'cid43662'] [92, 87, 85] [False, False, False]
+CMP U+975A 靚 ['cid00267', 'cid43665', 'cid43666'] [82, 82, 82] [False, False, False]
+CMP U+975C 靜 ['cid00268', 'cid43671', 'cid63003'] [92, 103, 105] [False, False, False]
+CMP U+9AA8 骨 ['cid00269', 'cid45132', 'cid45132'] [51, 48, 48] [False, False, True]
+CMP U+9EC3 黃 ['cid00270', 'cid46985', 'cid46985'] [49, 65, 65] [False, False, True]
+CMP U+9ED1 黑 ['cid00271', 'cid47019', 'cid47019'] [55, 61, 61] [False, False, True]
+DIFF lists: [['二', '十', '土', '士', '大', '小', '工', '干', '日', '月', '木', '田', '目', '禾', '靑', '青', '靕', '靖', '靗', '靘', '靚', '靜', '骨', '黃', '黑'], ['二', '十', '土', '士', '大', '小', '工', '干', '日', '月', '木', '田', '目', '禾', '靑', '青', '靕', '靖', '靗', '靘', '靚', '靜', '骨', '黃', '黑'], ['月', '青', '靕', '靖', '靗', '靘', '靚', '靜']]
+OTC 0 {'1': 'CJKFont1 Sans-KX Reviewed Part 1', '2': 'Regular', '4': 'CJKFont1 Sans-KX Reviewed Part 1 Regular', '6': 'CJKFont1Sans-KXReviewedPart1-Regular', '13': 'This Font Software is licensed under the SIL Open Font License, Version 1.1. This Font Software is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the SIL Open Font License for the specific language, permissions and limitations governing your use of this Font Software.', '14': 'http://scripts.sil.org/OFL', '16': 'CJKFont1 Sans-KX Reviewed Part 1', '17': 'Regular'} fsType 0 cmap 128 matches-otf-covered-outlines 128 of 128
+RASTER CJKFont1Sans-KXReviewedPart1-Regular.otf GenYoGothic2TC-R.otf threshold=32/255 size=120ppem 26 of 26 selected {'月': 667, '青': 524, '靜': 866, '骨': 623}
+RASTER CJKFont1Sans-KXReviewedPart1-Regular.otf GenYoGothic2TW-R.otf threshold=32/255 size=120ppem 26 of 26 selected {'月': 456, '青': 2207, '靜': 2863, '骨': 623}
+RASTER GenYoGothic2TC-R.otf GenYoGothic2TW-R.otf threshold=32/255 size=120ppem 1265 of 26627 selected {'月': 550, '青': 2173, '靜': 2598, '骨': 0}
